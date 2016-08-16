@@ -10,8 +10,7 @@ You may have some questions on how to get the most wins with this bot. I'll try 
 Because the progress of retweeting and searching is time-consuming and lot of interactions are required to win a single giveaway, you may don't want to have your computer running all the time. I found that running WinBot on a rasberry pie is quite easy and it wouldn't cost as much energy as on a PC. Another more exotic way ist to run it on a nas. In my case it's a synology. This works just fine. After installing python and twython on it, just use the preinstalled task scheduler to determine when WinBot should be active.  
 
 ### Configuration
-The most difficult part of trying to interact with twitters is the timing. Before you change some values under CONFIG in the winbot.py-file, you should take a look at the limits of twitters api:
- 
+The most difficult part of trying to interact with twitters is the timing. Before you change some values under CONFIG in the winbot.py-file, you should take a look at the limits of twitters api: 
 <br>https://dev.twitter.com/rest/public/rate-limits <br>
 
 If you strain it too much, your access will be blocked by twitter. If this happens, in most cases you will be able to unblock it in twitters application manager: <br>
