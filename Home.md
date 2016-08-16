@@ -11,13 +11,18 @@ Because the progress of retweeting and searching is time-consuming and lot of in
 
 ### Configuration
 The most difficult part of trying to interact with twitters is the timing. Before you change some values under CONFIG in the winbot.py-file, you should take a look at the limits of twitters api: https://dev.twitter.com/rest/public/rate-limits
-If you strain it too much, your access will be blocked by twitter. If this happens, in most cases you will be able to unblock it in twitters application manager: https://apps.twitter.com/
+If you strain it too much, your access will be blocked by twitter. If this happens, in most cases you will be able to unblock it in twitters application manager: 
+
+https://apps.twitter.com/
+
 However, the default configuration is the best one I came up with after a few weeks of try and error. But hey, if you feel lucky, go ahead and if you find a better on, let me know. 
 
 ## What to expect
 ###  How it usually goes
 Every few days you should check you notifications an the inbox on twitter. If you won something, they will most likely tell you about it in a DM. But sometimes you only will be mentioned in a tweet, so it is also necessary to check the notifications. Somehow, a lot of people (or bots, who knows?) will follow your Bot, retweet what you already retweeted and so on. Because of that, checking the notifications for wins is the most annoying part of the job. DMs are (compared to the notifications) rare. Some scam messages will reach you, and some messages starting with: 
+
 "xyz uses TrueTwit Validation...". 
+
 Just delete them. You're only interested in wins.
 ### How often am I going to win?
 The win-rate should be somewhere between 0,2-0,5%. To win once, WinBot must interact with at least 200 Tweets. That is quite a lot. But remember: Running it with the default settings will result in about 200-300 Tweets per day.
