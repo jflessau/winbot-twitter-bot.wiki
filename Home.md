@@ -29,7 +29,7 @@ Every few days you should check you notifications an the inbox on twitter. If yo
 Just delete them. You're only interested in wins.
 ### How often am I going to win?
 The win-rate should be somewhere between 0,2-0,5%. To win once, WinBot must interact with at least 200 Tweets. That is quite a lot. But remember: Running it with the default settings will result in about 200-300 Tweets per day.
-##What am i going to win
+##What am I going to win
 Most things are kind of useless. For example: The fist thing I won was a printed poster of a corgi. A whole lot of things like tickets are cool but too far away to use it. I recommend to give it away for free to someone you know or on the subreddit /r/RandomKindness/. But that's totally up to you. 
 
 
