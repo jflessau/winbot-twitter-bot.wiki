@@ -19,9 +19,9 @@ However, the default configuration is the best one I came up with after a few we
 
 ## What to expect
 ###  How it usually goes
-Every few days you should check you notifications an the inbox on twitter. If you won something, they will most likely tell you about it in a DM. But sometimes you only will be mentioned in a tweet, so it is also necessary to check the notifications. Somehow, a lot of people (or bots, who knows?) will follow your Bot, retweet what you already retweeted and so on. Because of that, checking the notifications for wins is the most annoying part of the job. DMs are (compared to the notifications) rare. Some scam messages will reach you, and some messages starting with: 
+Every few days you should check you notifications an the inbox on twitter. If you won something, they will most likely tell you about it in a DM. But sometimes you only will be mentioned in a tweet, so it is also necessary to check the notifications. Somehow, a lot of people (or bots, who knows?) will follow your Bot, retweet what you already retweeted and so on. Because of that, checking the notifications for wins is the most annoying part of the job. DMs are (compared to the notifications) rare. Some scam messages will reach you, and some messages starting with:<br> 
 
-"xyz uses TrueTwit Validation...". 
+"xyz uses TrueTwit Validation...".<br>
 
 Just delete them. You're only interested in wins.
 ### How often am I going to win?
