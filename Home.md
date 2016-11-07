@@ -4,10 +4,10 @@ WinBot was designed to interact with certain tweets in order to win giveaways or
 WinBot searches for tweets, which contain special keywords like "rt2win" (retweet to win). It follows the user, who ownes the tweet and retweets the tweet. This is in most cases sufficient to comply with the rules of giveaways on twitter.
 
 ## Optimization
-You may have some questions on how to get the most wins with this bot. I'll try to answer them and give you some advice based on my experiences in the last couple of weeks. If i missed something: Please feel free to ask as many questions as you want.
+You may have some questions on how to get the most wins with this bot. I'll try to answer them and give you some advice based on my experiences in the last couple of weeks. If I missed something: Please feel free to ask as many questions as you want.
 
 ### Where to run it
-Because the progress of retweeting and searching is time-consuming and lot of interactions are required to win a single giveaway, you may don't want to have your computer running all the time. I found that running WinBot on a rasberry pie is quite easy and it wouldn't cost as much energy as on a PC. Another more exotic way ist to run it on a nas. In my case it's a synology. This works just fine. After installing python and twython on it, just use the preinstalled task scheduler to determine when WinBot should be active.  
+Because the progress of retweeting and searching is time-consuming and lot of interactions are required to win a single giveaway, you probably do not want to have your computer running all the time. I found that running WinBot on a raspberry Pi is quite easy and it wouldn't cost as much energy as on a PC. Another more exotic way is to run it on a NAS. In my case it's a synology. This works just fine. After installing python and twython on it, just use the preinstalled task scheduler to determine when WinBot should be active.  
 
 ### Configuration
 The most difficult part of trying to interact with twitters api is the timing. Before you change some values under CONFIG in the winbot.py-file, you should take a look at the limits of twitters api:<br>
@@ -18,14 +18,14 @@ If you strain it too much, your access will be blocked by twitter. If this happe
 
 https://apps.twitter.com/<br>
 
-However, the default configuration is the best one I came up with after a few weeks of try and error. But hey, if you feel lucky, go ahead and if you find a better one, let me know. 
+However, the default configuration is the best one I came up with after a few weeks of trial and error. But hey, if you feel lucky, go ahead and maybe you will find a better one. 
 
 ###Why is there an unfollow function?
 WinBot newest function ist the unfollow-function. Appearlenty twitter will block your app if you are following too many users without having a certain amount of people following your bot. In my case, my bot was blocked after it reched 5000 follows. Because auf that, WinBot will unfollow users (if it follows more than 2000 users). The number of max. followed users is represented by the variable "follow_max" in winbot.py.<br>
-Twitters api won't give you all usernames of those your bot follows. (Only about the lates 100.) That's why Winbot saves these names in a .txt-file called "follows.txt" every time it follows someone.<br><br>
+Twitters api won't give you all usernames of those your bot follows. (Only about the lates 100.) That's why WinBot saves these names in a .txt-file called "follows.txt" every time it follows someone.<br><br>
 
-Long story short: If the max. amount of followed users is reached, Winbot starts to unfollow, starting with the first ones it followed, to follow users as long as possible in order to win. It'll try to unfollow as many users as it followed in the current session.<br>
-Unfollowing is also very time-consuming. In fact, if Winbot follows 200 new users and unfollows 200 old ones, this will double the needed time and also halves the chances to win. But it is neccessary to stay in the race for a long period of time. WinBot is designed to do so. The user shouldn't worry too much about the details. Set this bot up, and wait for wins. This would kind of be the slogan.  
+Long story short: If the max. amount of followed users is reached, Winbot starts to unfollow, starting with the first ones it followed, to follow users as long as possible in order to win. It will try to unfollow as many users as it followed in the current session.<br>
+Unfollowing is also very time-consuming. In fact, if Winbot follows 200 new users and unfollows 200 old ones, this will double the needed time and also halves the chances to win. But it is neccessary to stay in the race for a long period of time. WinBot is designed to do so. The user shouldn't worry too much about the details. Set this bot up, and wait for wins. This would kind of be it's slogan.  
 
 ## What to expect
 ###  How it usually goes
